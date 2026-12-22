@@ -1,10 +1,10 @@
 {
   "format": "zhuyin-offline-single-html",
   "version": 1,
-  "stationCount": 4,
+  "stationCount": 5,
   "questionCount": 400,
   "audioCount": 437,
-  "assetCount": 708,
-  "bytes": 87954693,
-  "sha256": "968b5e57afcf80dfbf76e6384ce6eeb9b9548274cf5ec754b9839ca04622cd35"
+  "assetCount": 722,
+  "bytes": 94505061,
+  "sha256": "8b20872010b028c60cd6881019d56b886bf6634ad3e9f28f8ba02a53b9b671c2"
 }
